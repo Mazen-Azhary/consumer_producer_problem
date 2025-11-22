@@ -1,6 +1,6 @@
 # Producer / Consumer Problem
 
-This repository contains a simple implementation of the classic Producer–Consumer (bounded-buffer) problem as part of a systems programming / operating systems lab , created by Khaled Bishr and Mazen Azhary.
+This repository contains a simple implementation of the classic Producer–Consumer (bounded-buffer) problem as part of the operating systems lab , created by Khaled Bishr and Mazen Azhary.
 
 The code demonstrates inter-thread/process synchronization to coordinate producers (which generate items) and consumers (which process items) while avoiding race conditions and ensuring correct buffer access and preventing memory leakage scenarios.
 
